@@ -1,0 +1,8 @@
+{
+  "name": "software-path-of-exile-2-2026",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node --test", "start": "node index.js"},
+  "rev": "f3uu-f6eb"
+}
