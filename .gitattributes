@@ -1,0 +1,7 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.java linguist-language=Java linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.php linguist-language=PHP linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# ft3y-6efb
